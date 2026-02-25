@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="clock-container">
+        <select id="timezone-select">
+            <option value="local">Your Local Time</option>
+            <option value="UTC">UTC (Universal Time)</option>
+            <option value="Asia/Karachi">Pakistan</option>
+            <option value="Asia/Kolkata">India</option>
+            <option value="Asia/Dubai">UAE</option>
+            <option value="Asia/Tokyo">Japan</option>
+            <option value="Europe/London">UK</option>
+            <option value="Europe/Paris">France</option>
+            <option value="Europe/Berlin">Germany</option>
+            <option value="America/New_York">USA - New York</option>
+            <option value="America/Los_Angeles">USA - Los Angeles</option>
+            <option value="Australia/Sydney">Australia - Sydney</option>
+            <option value="Africa/Cairo">Egypt</option>
+            <option value="Africa/Johannesburg">South Africa</option>
+            <!-- Add more if needed -->
+        </select>
+
+        <div class="clock">
+            <img src="clock2.png">
+            <div id="hour"></div>
+            <div id="minute"></div>
+            <div id="second"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

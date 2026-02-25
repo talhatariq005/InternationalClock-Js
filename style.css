@@ -1,0 +1,77 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.clock-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#timezone-select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #2e2e2e;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.clock {
+    position: relative;
+    height: 41vw;
+    width: 41vw;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 
+        0 0 40px rgba(255, 255, 255, 0.4),
+        0 20px 50px rgba(255, 255, 255, 0.2);
+}
+
+img {
+    height: 40vw;
+    width: 40vw;
+    object-fit: cover;
+}
+
+#hour, #minute, #second {
+    position: absolute;
+    border-radius: 20px;
+    transform-origin: bottom;
+}
+
+#hour {
+    height: 8vw;
+    width: 0.8vw;
+    background-color: rgb(251, 255, 0);
+    top: 30.4%;
+    left: 48.97%;
+}
+
+#minute {
+    height: 10vw;
+    width: 0.6vw;
+    background-color: rgb(255, 255, 255);
+    top: 25.5%;
+    left: 49.2%;
+}
+
+#second {
+    height: 12vw;
+    width: 0.5vw;
+    background-color: rgb(250, 2, 2);
+    top: 20.5%;
+    left: 49.3%;
+}
